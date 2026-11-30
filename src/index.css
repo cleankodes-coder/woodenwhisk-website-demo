@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* V3 Public Editorial Hospitality Palette */
+  --color-emerald-primary: #075346;
+  --color-emerald-deep: #033E35;
+  --color-ivory: #FCF8F1;
+  --color-peach: #EFC4A2;
+  --color-cream: #F3EDE3;
+  --color-gold: #D5A46A;
+  --color-ink: #202D27;
+  --color-muted: #65716C;
+
+  /* V3 Operations SaaS Dashboard Palette */
+  --color-dash-bg: #F7F8F6;
+  --color-dash-surface: #FFFFFF;
+  --color-dash-emerald: #075346;
+  --color-dash-ink: #202D27;
+  --color-dash-muted: #66736E;
+  --color-dash-border: #E6EAE6;
+  --color-dash-positive: #23846B;
+  --color-dash-warning: #D09B53;
+  --color-dash-critical: #C65F54;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #202D27;
+    background-color: #FCF8F1;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #D5A46A;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.editorial-hairline {
+  border-color: #E6EAE6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "The Wooden Whisk — Café & AI Catering Demo",
+  "description": "Interactive website redesign and AI catering operations demonstration prepared by Zavyo AI Studio for The Wooden Whisk, St Leonards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
